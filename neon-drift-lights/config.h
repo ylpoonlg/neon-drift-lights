@@ -37,7 +37,7 @@
 // Pin for throttle channel
 #define PIN_CH_THROT 2
 // Pin for aux1 channel
-#define PIN_CH_AUX1 -1
+#define PIN_CH_AUX1 3
 // Pin for aux2 channel
 #define PIN_CH_AUX2 -1
 
@@ -73,7 +73,7 @@
 // Number of pixels in brake light strip
 #define BRAKE2_LED_PIXELS 16
 // Use brake lights as tail lights when not braking (dimmed)
-#define BRAKE_AS_TAIL_LIGHTS true
+#define BRAKE_AS_TAIL_LIGHTS false
 // Dim head lights after a period of inactivity (in ms) (-1 to disable)
 #define HEADLIGHT_DIM_TIMEOUT 3000
 

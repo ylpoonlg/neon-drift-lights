@@ -26,7 +26,7 @@
 // Values lower than this are considered braking (for brake lights)
 #define BRAKE_THRESH -30
 // Values within +/-DECEL_NULL_THRESH are considered idle
-#define DECEL_NULL_THRESH 10
+#define DECEL_NULL_THRESH 5
 // Values lower than this are considered decel (for decel lights)
 #define DECEL_BRAKE_THRESH -60
 // Backfire is enabled above this value (when power reduces)
@@ -42,9 +42,9 @@
 // Head lights gradient effect
 #define HEAD_SMOOTHING 4
 // Brake lights gradient effect
-#define BRAKE_SMOOTHING 2
+#define BRAKE_SMOOTHING 1
 // Smoothing for decel lights when increasing power
-#define DECEL_SMOOTHING_UP 2
+#define DECEL_SMOOTHING_UP 4
 // Smoothing for decel lights when braking
 #define DECEL_SMOOTHING_DN 1
 // Gives a "delay" effect to the backfires
@@ -54,21 +54,21 @@
  * Timings (Subject to REFRESH_INTERVAL)
  */
 // How often the decel lights updates (in ms)
-#define DECEL_UPDATE_RATE 50
+#define DECEL_UPDATE_RATE 200
 // Hazard lights blink interval (in ms)
 #define HAZARD_INTERVAL 500
 // Maximum interval between two backfires (in ms)
-#define BACKFIRE_MAX_INTERVAL 200
+#define BACKFIRE_MAX_INTERVAL 500
 // Maximum duration of a backfire (in ms)
 #define BACKFIRE_MAX_DURATION 50
 
 /**
  * Colors and Intensities
  */
-#define DECEL_COLOR_RED 0xaa0000
-#define DECEL_COLOR_YELLOW 0xaa8800
-#define DECEL_COLOR_GREEN 0x00aa00
-#define DECEL_COLOR_BLUE 0x0000aa
+#define DECEL_COLOR_RED 0x880000
+#define DECEL_COLOR_YELLOW 0x886600
+#define DECEL_COLOR_GREEN 0x008800
+#define DECEL_COLOR_BLUE 0x000088
 #define BRAKE2_COLOR_RED 0xaa0000
 #define HEAD_LIGHT_MAX 128
 #define HEAD_LIGHT_MID 64
