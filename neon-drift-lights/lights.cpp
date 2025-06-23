@@ -82,6 +82,7 @@ static inline void handle_head_lights(const Channel channels[]) {
     filter.update_step(tar_value);
   }
   analogWrite(PIN_LED_HEAD, filter.get_value());
+  analogWrite(PIN_LED_GRILL, filter.get_value());
   last_tar = tar_value;
 }
 
@@ -244,6 +245,7 @@ void handle_lights(const Channel channels[]) {
 
 void setup_lights() {
   pinMode(PIN_LED_HEAD, OUTPUT);
+  pinMode(PIN_LED_GRILL, OUTPUT);
   pinMode(PIN_LED_BRAKE, OUTPUT);
   pinMode(PIN_LED_BRAKE2, OUTPUT);
   pinMode(PIN_LED_DECEL, OUTPUT);

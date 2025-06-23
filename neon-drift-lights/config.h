@@ -46,6 +46,8 @@
  */
 // Pin for head lights
 #define PIN_LED_HEAD 9
+// Pin for grill lights
+#define PIN_LED_GRILL 6
 // Pin for brake lights
 #define PIN_LED_BRAKE 10
 // Pin for brake light strip (WS2812B)
